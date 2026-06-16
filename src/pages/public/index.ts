@@ -1,0 +1,5 @@
+export { HomePage } from './HomePage'
+export { DocsPage } from './DocsPage'
+export { AuthPage } from './AuthPage'
+export { HostedPlanPage } from './HostedPlanPage'
+export { HostedPlanSuccessPage } from './HostedPlanSuccessPage'

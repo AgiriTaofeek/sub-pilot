@@ -1,0 +1,107 @@
+.button {
+  appearance: none;
+  border: 1px solid transparent;
+  border-radius: var(--radius-pill);
+  height: 40px;
+  padding: 0 var(--space-4);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: var(--space-2);
+  font-weight: 600;
+  letter-spacing: -0.005em;
+  cursor: pointer;
+  -webkit-user-select: none;
+  user-select: none;
+  text-decoration: none;
+  transition:
+    background-color 160ms cubic-bezier(0.2, 0, 0, 1),
+    border-color 160ms cubic-bezier(0.2, 0, 0, 1),
+    color 160ms cubic-bezier(0.2, 0, 0, 1),
+    transform 80ms cubic-bezier(0.2, 0, 0, 1);
+}
+
+.button:active {
+  transform: scale(0.985);
+}
+
+.button:focus-visible {
+  outline: 0;
+  box-shadow: 0 0 0 4px var(--color-focus-ring);
+}
+
+.button:disabled {
+  cursor: not-allowed;
+  opacity: 0.6;
+  transform: none;
+}
+
+.primary {
+  background:
+    linear-gradient(135deg, var(--color-action-primary), #00606a);
+  color: var(--color-text-inverse);
+  box-shadow: 0 12px 24px rgba(0, 116, 129, 0.18);
+}
+
+.primary:hover:not(:disabled) {
+  background:
+    linear-gradient(135deg, var(--color-action-primary-hover), #004c54);
+}
+
+.secondary {
+  background: rgba(255, 250, 240, 0.68);
+  border-color: var(--color-border-default);
+  color: var(--color-text-primary);
+}
+
+.secondary:hover:not(:disabled) {
+  background: var(--color-bg-subtle);
+}
+
+.ghost {
+  background: transparent;
+  border-color: transparent;
+  color: var(--color-text-primary);
+}
+
+.ghost:hover:not(:disabled) {
+  background: rgba(100, 116, 139, 0.14);
+}
+
+.destructive {
+  background: var(--danger-600);
+  color: var(--color-text-inverse);
+}
+
+.destructive:hover:not(:disabled) {
+  background: #b91c1c;
+}
+
+.nomba {
+  background:
+    linear-gradient(135deg, var(--color-action-nomba), #f08c00);
+  color: #0b1020;
+  box-shadow: 0 12px 24px rgba(255, 176, 0, 0.2);
+}
+
+.nomba:hover:not(:disabled) {
+  background:
+    linear-gradient(135deg, var(--color-action-nomba-hover), #b85f00);
+}
+
+.sizeSm {
+  height: 32px;
+  padding: 0 var(--space-3);
+  font-size: 14px;
+}
+
+.sizeMd {
+  height: 40px;
+  font-size: 14px;
+}
+
+.sizeLg {
+  height: 48px;
+  padding: 0 var(--space-5);
+  font-size: 15px;
+}
